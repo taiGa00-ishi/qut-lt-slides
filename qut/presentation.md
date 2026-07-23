@@ -59,8 +59,8 @@ style: |
   }
 ---
 
-<script src="theme/js/tailwindcss.js"></script>
-<script src="theme/js/tailwind.config.js"></script>
+<script src="../theme/js/tailwindcss.js"></script>
+<script src="../theme/js/tailwind.config.js"></script>
 
 <!-- _class: lead -->
 <!-- _paginate: false -->
